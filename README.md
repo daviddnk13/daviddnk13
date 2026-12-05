@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="David Vizcaíno — Python, automatización y criptografía post-cuántica" width="100%" />
+</p>
+
 <h1 align="center">¡Hola! Soy David 👋</h1>
 
 <p align="center">
@@ -17,6 +21,12 @@
 - 🔐 Me apasiona la **criptografía post-cuántica**: construí desde cero una firma digital basada solo en hash (WOTS+ + árbol de Merkle) que resistiría a un ordenador cuántico.
 - 💻 También monto cosas que no deberían funcionar… y funcionan: como un **Hackintosh** con arranque dual Windows + macOS en una Dell Vostro.
 
+## 🔭 En qué ando ahora
+
+- 🔐 Perfeccionando la **firma post-cuántica**: ahora con variante sin estado estilo SPHINCS+.
+- 🎬 Escalando la automatización de **TrucoCero** para que el canal se publique solo.
+- 🍏 Subiendo el Hackintosh a **macOS Sequoia** sin perder el arranque dual.
+
 ## 🚀 Proyectos destacados
 
 | Proyecto | Qué es |
@@ -26,6 +36,11 @@
 | 🎵 [**tiktok-auto**](https://github.com/daviddnk13/tiktok-auto) | Automatización de publicación en TikTok |
 | 📊 [**orion-dashboard-nuevo**](https://github.com/daviddnk13/orion-dashboard-nuevo) | Panel de control del ecosistema Orion |
 | 🌑 [**obsidianx**](https://github.com/daviddnk13/obsidianx) | ObsidianX ($OBX): criptomoneda de privacidad resistente a apagones (fork de Monero) + guardián P2P ligero con IA |
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=daviddnk13&repo=firma-postcuantica-Bitcoin&theme=tokyonight&locale=es" alt="Repo fijado: firma post-cuántica" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=daviddnk13&repo=obsidianx&theme=tokyonight&locale=es" alt="Repo fijado: ObsidianX" />
+</p>
 
 ## 🛠️ Tecnologías y herramientas
 
@@ -49,6 +64,12 @@
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=daviddnk13&theme=tokyonight&locale=es" alt="Racha de contribuciones" />
+</p>
+
+## 🏆 Trofeos
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=daviddnk13&theme=tokyonight&no-frame=true&row=1" alt="Trofeos de GitHub" />
 </p>
 
 ---

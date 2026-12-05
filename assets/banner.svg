@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="0.55" stop-color="#12203a"/>
+      <stop offset="1" stop-color="#1b1040"/>
+    </linearGradient>
+    <radialGradient id="brillo" cx="0.85" cy="0.2" r="0.7">
+      <stop offset="0" stop-color="#2f81f7" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#2f81f7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#fondo)"/>
+  <rect width="1200" height="320" fill="url(#brillo)"/>
+
+  <!-- rejilla sutil -->
+  <g stroke="#ffffff" stroke-opacity="0.045">
+    <path d="M0 64 H1200 M0 128 H1200 M0 192 H1200 M0 256 H1200"/>
+    <path d="M150 0 V320 M300 0 V320 M450 0 V320 M600 0 V320 M750 0 V320 M900 0 V320 M1050 0 V320"/>
+  </g>
+
+  <!-- árbol de Merkle decorativo -->
+  <g stroke="#2f81f7" stroke-width="2" stroke-opacity="0.8">
+    <path d="M980 70 L900 150 M980 70 L1060 150"/>
+    <path d="M900 150 L855 235 M900 150 L945 235"/>
+    <path d="M1060 150 L1015 235 M1060 150 L1105 235"/>
+  </g>
+  <g fill="#0d1117" stroke="#58a6ff" stroke-width="2.5">
+    <circle cx="980" cy="70" r="17"/>
+    <circle cx="900" cy="150" r="14"/>
+    <circle cx="1060" cy="150" r="14"/>
+    <circle cx="855" cy="235" r="11"/>
+    <circle cx="945" cy="235" r="11"/>
+    <circle cx="1015" cy="235" r="11"/>
+    <circle cx="1105" cy="235" r="11"/>
+  </g>
+  <circle cx="980" cy="70" r="6" fill="#2f81f7"/>
+  <text x="980" y="285" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#58a6ff">raíz de Merkle = clave pública</text>
+
+  <!-- texto principal -->
+  <text x="70" y="128" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="64" font-weight="700" fill="#ffffff">David Vizcaíno</text>
+  <text x="72" y="172" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="27" fill="#58a6ff">@daviddnk13 · Cuba 🇨🇺</text>
+  <text x="72" y="228" font-family="Consolas, Menlo, monospace" font-size="21" fill="#c9d1d9">Python · Automatización · Criptografía post-cuántica</text>
+  <text x="72" y="262" font-family="Consolas, Menlo, monospace" font-size="17" fill="#8b949e">$ firmar(mensaje) → resistente a Shor ✓</text>
+</svg>
