@@ -27,6 +27,19 @@
 - 🎬 Escalando la automatización de **TrucoCero** para que el canal se publique solo.
 - 🍏 Subiendo el Hackintosh a **macOS Sequoia** sin perder el arranque dual.
 
+## 🌌 Proyecto principal: ORIÓN
+
+> 🔒 **Proyecto privado.** ORIÓN es mi mayor proyecto y su código es cerrado: esto es solo su vitrina pública.
+
+**ORIÓN** es mi sistema de **inteligencia artificial multimercado**: observa varios mercados a la vez, recoge datos sin descanso y los convierte en señales y decisiones. Está construido como un ecosistema de piezas que trabajan juntas:
+
+- 🧠 **Núcleo ORIÓN** — el cerebro: la IA que analiza y decide.
+- 🔭 **Observatory** — el recolector: vigila y captura datos en continuo (desplegado en la nube, en Railway).
+- 📊 **Dashboard** — el panel de control desde donde se supervisa todo el sistema.
+- 💾 **Sistema de respaldos** — copias automáticas para que el ecosistema nunca pierda su memoria.
+
+Si te interesa el proyecto, lo que ves aquí es lo que se puede ver: el resto ocurre tras la puerta. 🚪
+
 ## 🚀 Proyectos destacados
 
 | Proyecto | Qué es |
@@ -34,7 +47,7 @@
 | 🔐 [**firma-postcuantica-Bitcoin**](https://github.com/daviddnk13/firma-postcuantica-Bitcoin) | Firma digital post-cuántica (WOTS+ + Merkle, tipo XMSS) y variante sin estado estilo SPHINCS+, en Python puro, con CLI, comparativa contra ECDSA y pruebas |
 | 🤖 **yt-shorts-auto** | El robot que publica los Shorts de TrucoCero solo: genera, sube y programa sin tocar un botón |
 | 🎵 [**tiktok-auto**](https://github.com/daviddnk13/tiktok-auto) | Automatización de publicación en TikTok |
-| 📊 [**orion-dashboard-nuevo**](https://github.com/daviddnk13/orion-dashboard-nuevo) | Panel de control del ecosistema Orion |
+| 📊 **Panel de ORIÓN** | El centro de mando del ecosistema ORIÓN (privado, ver arriba) |
 | 🌑 [**obsidianx**](https://github.com/daviddnk13/obsidianx) | ObsidianX ($OBX): criptomoneda de privacidad resistente a apagones (fork de Monero) + guardián P2P ligero con IA |
 
 <p align="center">
